@@ -1,0 +1,17 @@
+{
+  "name": "Dilmah Item Code Lookup",
+  "short_name": "Dilmah IMS",
+  "description": "Dilmah Engineering Inventory Management System - Item Code Lookup",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#006B6B",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "210x210",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
